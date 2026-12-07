@@ -1,0 +1,41 @@
+{
+  "packages": {
+    "changed": [
+      {
+        "name": "example-server",
+        "previous": "1.2.0-r0",
+        "current": "1.4.0-r0"
+      },
+      {
+        "name": "libcrypto3",
+        "previous": "3.0.0-r0",
+        "current": "3.0.1-r0"
+      },
+      {
+        "name": "glibc",
+        "previous": "2.40-r1",
+        "current": "2.40-r2"
+      }
+    ],
+    "added": [],
+    "removed": [
+      "busybox"
+    ]
+  },
+  "cves": {
+    "fixed": [
+      {
+        "id": "CVE-0000-00001",
+        "severity": "Critical"
+      },
+      {
+        "id": "CVE-0000-00002",
+        "severity": "Low"
+      }
+    ],
+    "introduced": []
+  },
+  "config": [
+    "User: \"65532\" -> \"0\""
+  ]
+}

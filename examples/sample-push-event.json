@@ -1,0 +1,13 @@
+{
+  "actor": {
+    "subject": "identity that pushed the image"
+  },
+  "body": {
+    "repository": "chainguard/nginx",
+    "display_name": "nginx",
+    "tag": "latest",
+    "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+    "type": "manifest",
+    "when": "2026-01-01T00:00:00.000000"
+  }
+}

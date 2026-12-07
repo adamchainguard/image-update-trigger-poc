@@ -1,0 +1,15 @@
+{
+  "images": [
+    "cgr.dev/chainguard/nginx:latest"
+  ],
+  "platform": "linux/amd64",
+  "min_severity": "high",
+  "watch_packages": ["glibc", "ld-linux", "openssl", "libssl", "libcrypto"],
+  "diff_tool": "syft-grype",
+  "advance_baseline_on_pull": true,
+
+  "registry": "cgr.dev",
+  "organization": "",
+  "subscription_identity": "",
+  "allow_events_without_token": false
+}
